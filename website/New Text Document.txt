@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Raghunath-Resume Website</title>
+
+  <style>
+
+    body {
+
+      font-family: Arial, sans-serif;
+
+      margin: 0;
+
+      background: #f4f6fa;
+
+      color: #333;
+
+    }
+
+
+
+    header nav ul {
+
+      display: flex;
+
+      list-style: none;
+
+      background: #333;
+
+      padding: 10px;
+
+      margin: 0;
+
+      flex-wrap: wrap;
+
+    }
+
+
+
+    header nav ul li {
+
+      margin-right: 15px;
+
+    }
+
+
+
+    header nav ul li a {
+
+      color: white;
+
+      text-decoration: none;
+
+      padding: 5px 10px;
+
+    }
+
+
+
+    header nav ul li a:hover {
+
+      background: #6aa4ff;
+
+      border-radius: 5px;
+
+    }
+
+
+
+    section {
+
+      padding: 40px 20px;
+
+    }
+
+
+
+    .hero {
+
+      padding: 60px 20px;
+
+      text-align: center;
+
+      background: linear-gradient(135deg, #6aa4ff, #8f7aff);
+
+      color: white;
+
+    }
+
+
+
+    .highlight {
+
+      color: #ffd54f;
+
+    }
+
+
+
+    .cards {
+
+      display: flex;
+
+      flex-wrap: wrap;
+
+      gap: 15px;
+
+      justify-content: center;
+
+    }
+
+
+
+    .card {
+
+      flex: 1 1 200px;
+
+      padding: 15px;
+
+      background: white;
+
+      border-radius: 8px;
+
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+
+      text-align: center;
+
+    }
+
+
+
+    .btn {
+
+      display: inline-block;
+
+      background: #6aa4ff;
+
+      color: white;
+
+      padding: 10px 15px;
+
+      border-radius: 5px;
+
+      text-decoration: none;
+
+      margin-top: 15px;
+
+    }
+
+
+
+    .about-box, .bio-box {
+
+      background: white;
+
+      margin: 15px 0;
+
+      padding: 15px;
+
+      border-radius: 8px;
+
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+
+    }
+
+
+
+    footer {
+
+      text-align: center;
+
+      background: #333;
+
+      color: white;
+
+      padding: 10px;
+
+      margin-top: 20px;
+
+    }
+
+
+
+    .hidden {
+
+      display: none;
+
+    }
+
+    html, body {
+
+  height: 100%;
+
+  margin: 0;
+
+  display: flex;
+
+  flex-direction: column;
+
+}
+
+.section {
+
+  flex: 1;
+
+}
+
+footer {
+
+  margin-top: auto;
+
+}
+
+
+
+    @keyframes fadeIn {
+
+      from { opacity: 0; transform: translateY(20px); }
+
+      to { opacity: 1; transform: translateY(0); }
+
+    }
+
+    @media(max-width: 768px) {
+
+      nav a { margin: 0 10px; font-size: 1rem; }
+
+      .section { padding: 20px; }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <header>
+
+    <nav>
+
+      <ul>
+
+        <li><a href="#" onclick="showPage('home')">Home</a></li>
+
+        <li><a href="#" onclick="showPage('about')">About</a></li>
+
+        <li><a href="#" onclick="showPage('resume')">Resume</a></li>
+
+        <li><a href="#" onclick="showPage('biodata')">Bio Data</a></li>
+
+        <li><a href="#" onclick="showPage('contact')">Contact</a></li>
+
+      </ul>
+
+    </nav>
+
+  </header>
+
+
+
+  <!-- Home -->
+
+  <main id="home">
+
+    <section class="hero">
+
+      <h1>Hi, I’m <span class="highlight">RAGHUNATH B</span></h1>
+
+      <p>Aspiring Software Engineer</p>
+
+      <a href="#" onclick="showPage('resume')" class="btn">View Resume</a>
+
+    </section>
+
+
+
+    <section>
+
+      <h2>Highlights</h2>
+
+      <div class="cards">
+
+        <div class="card">Skilled in JavaScript, React, Node.js</div>
+
+        <div class="card">Strong foundation in DSA & Algorithms</div>
+
+        <div class="card">Experience in Hackathons & Projects</div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+
+  <!-- About -->
+
+  <main id="about" class="hidden">
+
+    <section>
+
+      <h1>About Me</h1>
+
+      <div class="about-box">
+
+        <p>Hello! I’m a passionate software engineer who enjoys building web applications and solving real-world problems using technology.</p>
+
+      </div>
+
+      <div class="about-box">
+
+        <h2>Interests</h2>
+
+        <ul>
+
+          <li>Web Development</li>
+
+          <li>Open Source Contributions</li>
+
+        </ul>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+
+  <!-- Resume -->
+
+  <main id="resume" class="hidden">
+
+    <section>
+
+      <h1>Resume</h1>
+
+      
+
+
+
+      <h2>Skills</h2>
+
+      <ul>
+
+        <li>Frontend: HTML, CSS, JavaScript, React</li>
+
+        <li>Backend: Node.js, Express, MongoDB</li>
+
+        <li>Tools: Git, Docker</li>
+
+      </ul>
+
+
+
+      <h2>Education</h2>
+      <p>SLV PU college,chitradurga, 2022-2023</p>
+      <p>B.Tech in Computer Science, 2023–2027</p>
+
+       <h2>Projects</h2>
+
+      <ul>
+
+        <li><strong>Landlord Expenses & Labour Management System:</strong> A full-stack application to manage landlord expenses and worker wages with reporting and analytics.</li>
+
+        <li><strong>Portfolio Website:</strong> A personal portfolio showcasing resume, skills, and projects built with HTML, CSS, and JavaScript.</li>
+
+        <li><strong>Student Result Management:</strong> A system to store, update, and generate student marks and performance reports using MySQL & Python.</li>
+
+      </ul>
+
+    </div>
+
+    </section>
+
+  </main>
+
+
+
+  <!-- Bio Data -->
+
+  <main id="biodata" class="hidden">
+
+    <section>
+
+      <h1>Bio Data</h1>
+
+      <div class="bio-box">
+
+        <p><strong>Full Name:</strong> Raghunath B</p>
+
+        <p><strong>Date of Birth:</strong> 04 January 2005</p>
+
+        <p><strong>Gender:</strong> Male</p>
+
+        <p><strong>Nationality:</strong> Indian</p>
+
+        <p><strong>Blood Group:</strong> B+</p>
+
+        <p><strong>Languages Known:</strong> English, Hindi, Kannada</p>
+
+        <p><strong>Address:</strong> Chitradurga, Karnataka</p>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+
+  <!-- Contact -->
+
+  <main id="contact" class="hidden">
+
+    <section>
+
+      <h1>Contact Me</h1>
+
+      <div class="bio-box">
+
+        <p><strong>Phone:</strong> +91 9810568889</p>
+
+        <p><strong>Email:</strong> raghu..@email.com</p>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+
+  <footer>
+
+    <p>© <span id="year"></span> Raghunath B</p>
+
+  </footer>
+
+
+
+  <script>
+
+    function showPage(pageId) {
+
+      document.querySelectorAll("main").forEach(m => m.classList.add("hidden"));
+
+      document.getElementById(pageId).classList.remove("hidden");
+
+    }
+
+
+
+    document.addEventListener("DOMContentLoaded", () => {
+
+      document.getElementById("year").textContent = new Date().getFullYear();
+
+    });
+
+  </script>
+
+</body>
+
+</html>
